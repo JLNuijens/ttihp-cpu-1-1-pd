@@ -1,0 +1,40 @@
+# Potential-difference CPU 1.1. Separate from the clocked UART entry.
+project:
+  title:        "CPU 1.1 potential difference"
+  author:       "Joshua Luke Nuijens / Axiom 1 Technology, LLC"
+  discord:      ""
+  description:  "Combinational. The input difference is the result. The clock pin is not used."
+  language:     "Verilog"
+  clock_hz:     0
+  tiles:        "1x1"
+  top_module:   "tt_um_jlnuijens_one11_pd"
+  source_files:
+    - "project.v"
+
+pinout:
+  ui[0]: "NEG 1"
+  ui[1]: "NEG 2"
+  ui[2]: "NEG 4"
+  ui[3]: "NEG 8"
+  ui[4]: "NEG 16"
+  ui[5]: "NEG 32"
+  ui[6]: "NEG 64"
+  ui[7]: "NEG 128"
+  uo[0]: "DIFF 0"
+  uo[1]: "DIFF 1"
+  uo[2]: "DIFF 2"
+  uo[3]: "DIFF 3"
+  uo[4]: "DIFF 4"
+  uo[5]: "DIFF 5"
+  uo[6]: "DIFF 6"
+  uo[7]: "DIFF 7"
+  uio[0]: "POS 1"
+  uio[1]: "POS 2"
+  uio[2]: "POS 4"
+  uio[3]: "POS 8"
+  uio[4]: "POS 16"
+  uio[5]: "POS 32"
+  uio[6]: "POS 64"
+  uio[7]: "POS 128"
+
+yaml_version: 6
