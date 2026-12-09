@@ -4,7 +4,6 @@ on:
     paths-ignore:
       - 'README.md'
       - 'docs/**'
-      - '.github/workflows/test.yaml'
       - '.github/workflows/gds.yaml'
   workflow_dispatch:
 jobs:
@@ -34,7 +33,7 @@ jobs:
           cd test
           make clean
           make
-          ! grep failure results.xml
+          python -c "import xml.etree.ElementTree as ET,sys; r=ET.parse('results.xml').getroot(); bad=[s for s in r.iter('testsuite') if int(s.get('failures','0')) or int(s.get('errors','0'))]; sys.exit(1 if bad else 0)"
 
       - name: Test Summary
         uses: test-summary/action@v2.4
