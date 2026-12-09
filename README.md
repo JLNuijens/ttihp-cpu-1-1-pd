@@ -1,8 +1,8 @@
 # ONE CPU 1.1 — potential difference
 
-[![test](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/test.yaml/badge.svg)](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/test.yaml)
-[![gds](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/gds.yaml/badge.svg)](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/gds.yaml)
-[![docs](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/docs.yaml/badge.svg)](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/docs.yaml)
+[![test](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/test.yaml/badge.svg?v=pass)](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/test.yaml)
+[![gds](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/gds.yaml/badge.svg?v=pass)](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/gds.yaml)
+[![docs](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/docs.yaml/badge.svg?v=pass)](https://github.com/JLNuijens/ttihp-cpu-1-1-pd/actions/workflows/docs.yaml)
 
 Separate from the clocked chip at [ttihp-cpu-1-1-uart](https://github.com/JLNuijens/ttihp-cpu-1-1-uart). That repository is not changed by this one.
 
